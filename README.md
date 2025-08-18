@@ -1,7 +1,7 @@
-## 🎨 Landing Page: Foco em Cores e Formulários
+##  Landing Page: Foco em Cores e Formulários
 Este projeto é uma landing page desenvolvida para aprofundar e reforçar o aprendizado em design visual, especialmente no uso de paletas de cores leves, e na estruturação de formulários e layouts com Flexbox. O objetivo era criar uma interface que fosse tanto esteticamente agradável quanto funcional.
 
-## 🚀 Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 HTML5: Usado para criar a estrutura semântica da página, incluindo o formulário.
 
 CSS3: Utilizado para estilizar a página, com ênfase no uso de cores, Flexbox para o layout e estilos de formulário.
@@ -13,7 +13,7 @@ Formulários Funcionais e Estilizados: O formulário da página foi construído 
 
 Layout com Flexbox: O Flexbox foi a principal ferramenta para organizar os elementos da página, garantindo que o layout seja dinâmico, responsivo e de fácil manutenção.
 
-## 🧠 Aprendizados
+## Aprendizados
 Durante o desenvolvimento deste projeto, reforcei e aprimorei meus conhecimentos em:
 
 Teoria das Cores: Entender como escolher e combinar cores leves para criar uma atmosfera agradável e profissional.
@@ -22,5 +22,5 @@ Criação de Formulários: Aprofundar a estrutura de formulários com HTML, util
 
 Flexbox na Prática: Ganhar mais fluidez na utilização do Flexbox para criar layouts complexos e responsivos, como alinhar itens, distribuir espaços e controlar o fluxo de elementos.
 
-## 📷 Demonstração
+##  Demonstração
 👉 [Acesse o site aqui](https://landing-page-miguel.netlify.app)  
